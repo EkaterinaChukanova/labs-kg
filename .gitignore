@@ -1,0 +1,18 @@
+# Папки сборки
+build/
+_deps/
+out/
+cmake-build-*/
+
+# IDE
+.vs/
+.idea/
+*.user
+
+# Скомпилированные файлы
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
